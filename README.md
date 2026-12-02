@@ -1,4 +1,4 @@
-                                          
+![Badge en Desarollo](https://img.shields.io/badge/STATUS-EN%20DESAROLLO-gree                                          
                                           
                                             #GAMES IN PYTHON
 
@@ -61,3 +61,8 @@
           No está validado para números, otras letras y/o entradas alfanuméricas.
           El terminal debe cerrar cuando esribas "NO".
 
+
+#Problemas y soluciones hasta la fecha:
+
+          La pagina web no está disponible, el host está desfasado, se procederá a implementar HTTPS en lugar del antiguo http.
+                Se emigrará la pagina web al nuevo host: https://tiiny.host/
