@@ -67,7 +67,10 @@
           La pagina web no está disponible, el host está desfasado, se procederá a implementar HTTPS en lugar del antiguo http.
           Se migrará la pagina web al nuevo host: https://tiiny.host/.
           
-          Todos los archivos se suben directamente desde una maquina virtual y el programa FileZilla, motivo de que muchas versiones fueron extraídas por no                   llegar bien al servidor y tambien que los hosts no tenian sistemas FTP para poder editar la página web desde el programa sin acceder al panel de control             del host, ya que es tedioso, tardado editar y subir archivos desde el navegador.
+          Todos los archivos se suben directamente desde una maquina virtual y el programa FileZilla,
+          motivo de que muchas versiones fueron extraídas por no llegar bien al servidor y tambien que
+          los hosts no tenian sistemas FTP para poder editar la página web desde el programa sin acceder
+          al panel de control del host, ya que es tedioso, tardado editar y subir archivos desde el navegador.
 
           Los archivos funcionan correctamente, no se reportaron problemas hasta la fecha de esta edición.
           Se optimizarán los juegos para que sea más intiutivo y didáctico.
